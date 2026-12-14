@@ -1,17 +1,3 @@
-# rendezvous_app
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# 다출발지 랑데부 & 모빌리티 비용 최적화 앱 (`rendezvous_app`)
+- **학번 / 이름:** 2023136094 최주현
+- **핵심 기능:** 다출발지(기흥역·모란역·잠실역 등) 기반 최적 합류 거점 도출, 시간가치·이동 편차 반영 통합 비용 비교, 일정 확정 티켓 생성
